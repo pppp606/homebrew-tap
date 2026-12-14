@@ -1,6 +1,6 @@
 cask "meetlint" do
-  version "0.1.1"
-  sha256 "62dbdb5a1742749750c11a85f318f9a65b23853d95eee9aa650d5d0b36e03afb"
+  version "0.1.2"
+  sha256 "c114cf2c47a7af0b4f7ed6e23fbab1d672d7e60896986f06c547f8eabb55699d"
 
   url "https://github.com/pppp606/meetlint/releases/download/v#{version}/Meetlint.dmg"
   name "Meetlint"
